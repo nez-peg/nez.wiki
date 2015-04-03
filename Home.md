@@ -1,1 +1,1 @@
-Nez - an PEG-based parsing library
+Nez - a PEG-based parsing library
